@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #F8F5EE; --card: #FFFFFF; --border: #E6DFD1; --text: #1E201D;
+  --meta: #5F5B52; --accent: #123F32; --gold: #BFA054;
+  /* Modal kirim: mengikuti screenshot referensi. Ganti nilai ini untuk menyamakan dengan palet hijau. */
+  --m-surface: #0b1220; --m-line: #1d6fd6; --m-btn: #1f7bf2; --m-ghost: #1e293b; --m-muted: #8a96ad;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0F1613; --card: #16201C; --border: #26352E; --text: #F2EDE2;
+    --meta: #A7B0AA; --accent: #2E7D63; --gold: #D4B46A;
+  }
+}
+body { background: var(--bg); color: var(--text); font-family: var(--font-inter), system-ui, sans-serif; }
+.tnum { font-variant-numeric: tabular-nums; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
